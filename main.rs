@@ -10,20 +10,20 @@ fn main() {
     println!("global_cpu_usage {}", sys.global_cpu_usage());
     println!("available_memory {}", sys.available_memory());
 
-    println!("{:?}", System::boot_time());
-    println!("{:?}", System::cpu_arch());
-    println!("{:?}", System::cgroup_limits(&sys));
-    println!("{:?}", System::physical_core_count());
-    println!("{:?}", System::cpus(&sys));
-    println!("{:?}", System::distribution_id());
-    println!("{:?}", System::load_average());
-    println!("{:?}", System::os_version());
-    println!("{:?}", System::long_os_version());
-    println!("{:?}", System::kernel_long_version());
-    println!("{:?}", System::kernel_version());
-    println!("{:?}", System::distribution_id_like());
-    println!("{:?}", System::host_name());
-    println!("{:?}", System::open_files_limit());
+    println!("boot_time {:?}", System::boot_time());
+    println!("cpu_arch {:?}", System::cpu_arch());
+    println!("cgroup_limits {:?}", System::cgroup_limits(&sys));
+    println!("physical_core_count {:?}", System::physical_core_count());
+    println!("cpus {:?}", System::cpus(&sys));
+    println!("distribution_id {:?}", System::distribution_id());
+    println!("load_average {:?}", System::load_average());
+    println!("os_version {:?}", System::os_version());
+    println!("long_os_version {:?}", System::long_os_version());
+    println!("kernel_long_version {:?}", System::kernel_long_version());
+    println!("kernel_version {:?}", System::kernel_version());
+    println!("distribution_id_like {:?}", System::distribution_id_like());
+    println!("host_name {:?}", System::host_name());
+    println!("open_files_limit {:?}", System::open_files_limit());
     explication();
 }
 
